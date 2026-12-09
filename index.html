@@ -5,6 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Nimmo Smith Technologies Limited — open marine technology for accessible ocean sensing. Based in Devon, UK.">
   <title>Nimmo Smith Technologies Limited</title>
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nimmosmith.co.uk/">
+  <meta property="og:title" content="Nimmo Smith Technologies Limited">
+  <meta property="og:description" content="Open marine technology for accessible ocean sensing, including CANARY&reg;, an open-source holographic particle sensor.">
+  <meta property="og:image" content="https://nimmosmith.co.uk/assets/img/canary-og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="627">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
   <link rel="icon" type="image/png" sizes="48x48" href="assets/img/favicon-48.png">
 
@@ -19,6 +27,7 @@
       --navy:      #0B2240;
       --teal:      #127A8C;
       --teal-lt:   #E6F2F4;
+      --amber:     #E8B020;
       --text:      #1A3040;
       --muted:     #5A7080;
       --border:    #D0E2E6;
@@ -136,6 +145,20 @@
       margin-bottom: 1.5rem;
     }
 
+    /* Amber is reserved for CANARY */
+    .canary-card { border-top: 4px solid var(--amber); }
+
+    article + .section-label { margin-top: 2rem; }
+
+    .shot-pair {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+      margin-bottom: 1.1rem;
+    }
+    .shot-pair .project-shot { margin-bottom: 0.4rem; }
+    .shot-pair figcaption { font-size: 0.8rem; color: var(--muted); line-height: 1.5; }
+
     .card-header {
       display: flex;
       align-items: center;
@@ -239,6 +262,7 @@
       .about   { padding: 2.5rem 1.5rem; }
       .projects { padding: 3rem 1.5rem; }
       .project-card { padding: 1.5rem; }
+      .shot-pair { grid-template-columns: 1fr; }
       footer   { padding: 2.5rem 1.5rem; }
     }
 
@@ -279,8 +303,73 @@
   <hr class="rule">
 
   <!-- ── Projects ───────────────────────────────────────────── -->
-  <section class="projects" aria-label="Open software">
+  <section class="projects" aria-label="Projects">
     <div class="container">
+
+      <span class="section-label">Open Hardware</span>
+
+      <article class="project-card canary-card">
+        <div class="card-header">
+          <img class="project-logo"
+               src="assets/img/canary-mark.svg"
+               alt="CANARY logo">
+          <h3>CANARY&reg; <span class="badge">Work in progress</span></h3>
+        </div>
+        <p><em>Plankton are canaries in the coal mine of ocean health.</em></p>
+        <img class="project-shot"
+             src="assets/img/canary-instrument.jpg"
+             width="1200" height="675"
+             alt="The CANARY instrument resting on a rock beside a rock pool: two clear tubes joined by a short open section">
+        <p>
+          An open-source holographic particle sensor for accessible ocean
+          monitoring. A compact, self-contained, hand-deployable instrument of
+          about 1&nbsp;kg, low-cost, low-maintenance, robust and flexible:
+          designed to image particles from about 12&nbsp;&micro;m to
+          2&nbsp;mm in diameter, freely suspended within a 0.41&nbsp;mL sample
+          volume (with the 50&nbsp;mm spacer), at up to 5 frames a second, to a
+          design depth of 100&nbsp;m.
+        </p>
+        <p>
+          CANARY is
+          designed for flexible use: in the lab, dipped into a bucket,
+          hand-lowered from a boat, dock or bridge, towed, or mounted on other
+          instrument frames and autonomous vehicles.
+        </p>
+        <div class="shot-pair">
+          <figure>
+            <img class="project-shot"
+                 src="assets/img/canary-field-test.jpg"
+                 width="780" height="438"
+                 alt="CANARY submerged in a shallow rock pool, with the 50 mm gap between its windows marked">
+            <figcaption>First field test. The two windows are 50&nbsp;mm apart.</figcaption>
+          </figure>
+          <figure>
+            <img class="project-shot"
+                 src="assets/img/canary-reconstruction.jpg"
+                 width="780" height="439"
+                 alt="Preview reconstruction of a brine shrimp nauplius with a 200 micrometre scale bar">
+            <figcaption>Brine shrimp nauplius, recorded in the lab: a preview from the instrument's web interface.</figcaption>
+          </figure>
+        </div>
+        <p>
+          A prototype is built and working and currently undergoing further
+          testing and validation. The build and user guides are still to come,
+          and the designs may change. Open source under GPL-3.0-or-later (software),
+          CERN-OHL-S-2.0 (hardware) and CC-BY-SA-4.0 (documentation).
+          CANARY is a registered UK trademark of Nimmo Smith Technologies
+          Limited.
+        </p>
+        <p>
+          Paid support, assembled and custom versions:
+          <a href="mailto:info@nimmosmith.co.uk">info@nimmosmith.co.uk</a>
+        </p>
+        <a class="project-link"
+           href="https://github.com/nimmo-smith-technologies/CANARY"
+           target="_blank" rel="noopener noreferrer">View on GitHub</a>
+        <a class="project-link"
+           href="https://doi.org/10.5281/zenodo.24990310"
+           target="_blank" rel="noopener noreferrer">Cite (DOI)</a>
+      </article>
 
       <span class="section-label">Open Software</span>
 
